@@ -1,12 +1,12 @@
 # Run tests in random order
 on:
   push:
-    branches: [main, master]
+    branches: [main, master, test-random-order]
   pull_request:
-    branches: [main, master]
+    branches: [main, master, test-random-order]
 
 name: check-random-test-order
 
 jobs:
   check-random-test-order:
-    uses: easystats/workflows/.github/workflows/check-random-test-order.yaml@main
+    uses: easystats/workflows/.github/workflows/check-random-test-order.yaml@fix-random-test-order
